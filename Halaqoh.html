@@ -1206,16 +1206,17 @@
     const GAS_LOGIN_URL = "https://script.google.com/macros/s/AKfycbxaX_H84H5OMlcWOC8UcXdIeJyKXgHjvRHZGksNNO6GX6UK5BiEJypmKmP1mafwdNlKKA/exec";
     let currentUser = null;
     
-    const menuForRole = {
+const menuForRole = {
       public: [
         { id: 'home', label: '🏠 Beranda', type: 'link', url: 'index.html' },
         { id: 'informasi', label: '📢 Informasi Tahfizh', type: 'link', url: 'Informasi.html' },
         { id: 'nasihat', label: '💡 Nasihat & Motivasi', type: 'link', url: 'Nasihat.html' },
-        { id: 'program', label: '📚 Program Tahfiz', type: 'link', url: 'Program Tahfiz.html' },
+        { id: 'program', label: '📚 Program Tahfiz', type: 'link', url: 'Program_Tahfiz.html' },
         { id: 'alumni', label: '🎓 Alumni', type: 'link', url: 'Alumni.html' },
         { id: 'Musammi', label: '💼 Musammi', type: 'link', url: 'Musammi.html' },
-        { id: 'dataJuz', label: '📊 Data Hafalan', type: 'link', url: 'Data Juz.html' },
-        { id: 'jadwalUjian', label: '📅 Jadwal Ujian', type: 'link', url: 'Pajangan Jadwal Ujian.html' },
+        { id: 'dataJuz', label: '📊 Data Hafalan', type: 'link', url: 'Data_Juz.html' },
+        { id: 'halaqoh', label: '📖 Halaqoh', type: 'link', url: 'Halaqoh.html' },
+        { id: 'jadwalUjian', label: '📅 Jadwal Ujian', type: 'link', url: 'Pajangan_Jadwal_Ujian.html' },
         { id: 'tajwid', label: '💎 Materi Tajwid', type: 'link', url: 'Tajwid.html' },
         { id: 'Lajnah', label: '💻 Lajnah Tahfidz', type: 'section', target: 'LajnahSection' }
       ],
@@ -1223,14 +1224,15 @@
         { id: 'home', label: '🏠 Beranda', type: 'link', url: 'index.html' },
         { id: 'informasi', label: '📢 Informasi Tahfizh', type: 'link', url: 'Informasi.html' },
         { id: 'nasihat', label: '💡 Nasihat & Motivasi', type: 'link', url: 'Nasihat.html' },
-        { id: 'program', label: '📚 Program Tahfiz', type: 'link', url: 'Program Tahfiz.html' },
+        { id: 'program', label: '📚 Program Tahfiz', type: 'link', url: 'Program_Tahfiz.html' },
         { id: 'alumni', label: '🎓 Alumni', type: 'link', url: 'Alumni.html' },
         { id: 'Musammi', label: '💼 Musammi', type: 'link', url: 'Musammi.html' },
-        { id: 'dataJuz', label: '📊 Data Hafalan', type: 'link', url: 'Data Juz.html' },
-        { id: 'jadwalUjian', label: '📅 Jadwal Ujian', type: 'link', url: 'Pajangan Jadwal Ujian.html' },
+        { id: 'dataJuz', label: '📊 Data Hafalan', type: 'link', url: 'Data_Juz.html' },
+        { id: 'halaqoh', label: '📖 Halaqoh', type: 'link', url: 'Halaqoh.html' },
+        { id: 'jadwalUjian', label: '📅 Jadwal Ujian', type: 'link', url: 'Pajangan_Jadwal_Ujian.html' },
         { id: 'tajwid', label: '💎 Materi Tajwid', type: 'link', url: 'Tajwid.html' },
-        { id: 'jadwalPenguji', label: '📋 Jadwal Penguji', type: 'link', url: 'Pajangan Jadwal Penguji.html' },
-        { id: 'votingPenguji', label: '🗳️ Voting Penguji', type: 'link', url: 'Voting Penguji.html' },
+        { id: 'jadwalPenguji', label: '📋 Jadwal Penguji', type: 'link', url: 'Pajangan_Jadwal_Penguji.html' },
+        { id: 'votingPenguji', label: '🗳️ Voting Penguji', type: 'link', url: 'Voting_Penguji.html' },
         { id: 'panduan', label: '📘 Panduan Tahfizh', type: 'section', target: 'panduanSection' },
         { id: 'Lajnah', label: '💻 Lajnah Tahfidz', type: 'section', target: 'LajnahSection' }
       ],
@@ -1238,18 +1240,18 @@
         { id: 'home', label: '🏠 Beranda', type: 'link', url: 'index.html' },
         { id: 'informasi', label: '📢 Informasi Tahfizh', type: 'link', url: 'Informasi.html' },
         { id: 'nasihat', label: '💡 Nasihat & Motivasi', type: 'link', url: 'Nasihat.html' },
-        { id: 'program', label: '📚 Program Tahfiz', type: 'link', url: 'Program Tahfiz.html' },
+        { id: 'program', label: '📚 Program Tahfiz', type: 'link', url: 'Program_Tahfiz.html' },
         { id: 'alumni', label: '🎓 Alumni', type: 'link', url: 'Alumni.html' },
         { id: 'Musammi', label: '💼 Musammi', type: 'link', url: 'Musammi.html' },
-        { id: 'dataJuz', label: '📊 Data Hafalan', type: 'link', url: 'Data Juz.html' },
+        { id: 'dataJuz', label: '📊 Data Hafalan', type: 'link', url: 'Data_Juz.html' },
         { id: 'halaqoh', label: '📖 Halaqoh', type: 'link', url: 'Halaqoh.html' },
-        { id: 'jadwalUjian', label: '📅 Jadwal Ujian', type: 'link', url: 'Pajangan Jadwal Ujian.html' },
+        { id: 'jadwalUjian', label: '📅 Jadwal Ujian', type: 'link', url: 'Pajangan_Jadwal_Ujian.html' },
         { id: 'tajwid', label: '💎 Materi Tajwid', type: 'link', url: 'Tajwid.html' },
         { id: 'panduan', label: '📘 Panduan Tahfizh', type: 'section', target: 'panduanSection' },
-        { id: 'jadwalPenguji', label: '📋 Jadwal Penguji', type:'link', url: 'Pajangan Jadwal Penguji.html' },
-        { id: 'votingPenguji', label: '🗳️ Voting Penguji', type: 'link', url: 'Voting Penguji.html' },
-        { id: 'buatJadwalUjian', label: '✏️ Buat Jadwal Ujian', type:'link', url: 'Jadwal Ujian Generator.html' },
-        { id: 'buatJadwalPenguji', label: '📝 Buat Jadwal Penguji', type:'link', url: 'Jadwal Penguji Generator.html' },
+        { id: 'jadwalPenguji', label: '📋 Jadwal Penguji', type:'link', url: 'Pajangan_Jadwal_Penguji.html' },
+        { id: 'votingPenguji', label: '🗳️ Voting Penguji', type: 'link', url: 'Voting_Penguji.html' },
+        { id: 'buatJadwalUjian', label: '✏️ Buat Jadwal Ujian', type:'link', url: 'Jadwal_Ujian_Generator.html' },
+        { id: 'buatJadwalPenguji', label: '📝 Buat Jadwal Penguji', type:'link', url: 'Jadwal_Penguji_Generator.html' },
         { id: 'Lajnah', label: '💻 Lajnah Tahfidz', type: 'section', target: 'LajnahSection' }
       ]
     };
